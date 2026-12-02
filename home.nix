@@ -18,6 +18,7 @@
     fastfetch
     pfetch
     eza
+    bat
     ripgrep
     ttyper
     obsidian
