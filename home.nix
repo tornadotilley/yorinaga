@@ -23,7 +23,7 @@
     ttyper
     obsidian
     foliate
-    discord
+   # discord
   ];
   programs.vim = {
     enable = true;
